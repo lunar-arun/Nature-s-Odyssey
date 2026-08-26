@@ -7,7 +7,7 @@
 
 ## 📌 Project Overview
 
-**Nature's Odyssey** is a highly polished, fully self-contained web experience that turns environmental consciousness into an immersive RPG journey. 
+**Nature's Odyssey** is a highly polished, fully self-contained web experience that turns environmental consciousness into an immersive RPG journey..
 
 The application is structured as a **pure client-side single-page application (SPA)** with zero server dependencies. It uses browser-level `localStorage` for data persistence, rendering immediate feedback with zero network latency.
 
