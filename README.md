@@ -1,6 +1,6 @@
 # Nature's Odyssey 🌍🐾
 
-> **[Challenge 3] Carbon Footprint Awareness Platform**  
+> **[Challenge 3] Carbon Footprint Awareness Platform!**  
 > *A state-of-the-art, gamified client-side platform designed to help individuals track, understand, and dramatically reduce their carbon emissions through interactive real-world habits, mini-games, and progressive UI transformations.*
 
 ---
